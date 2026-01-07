@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Waf Hotel</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f5f5f5;
+      color: #333;
+    }
+
+    header {
+      background: url('https://images.unsplash.com/photo-1566073771259-6a8506099945') center/cover;
+      height: 80vh;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 48px;
+      background: rgba(0,0,0,0.5);
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    nav {
+      background: #2c3e50;
+      padding: 15px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 50px;
+      text-align: center;
+    }
+
+    .rooms {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .room {
+      background: white;
+      width: 280px;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+    }
+
+    .room img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .room h3 {
+      margin: 15px 0 5px;
+    }
+
+    footer {
+      background: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    button {
+      background: #27ae60;
+      border: none;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+    button:hover {
+      background: #1e8449;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#rooms">Rooms</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <header>
+    <h1>Welcome to Waf Hotel</h1>
+  </header>
+
+  <section id="about">
+    <h2>About Our Hotel</h2>
+    <p>
+      Serenity Hotel offers luxury, comfort, and unforgettable experiences.
+      Located in a peaceful environment, perfect for relaxation and vacations.
+    </p>
+  </section>
+
+  <section id="rooms">
+    <h2>Our Rooms</h2>
+    <div class="rooms">
+      <div class="room">
+        <img src="https://images.unsplash.com/photo-1501117716987-c8e1ecb2101f">
+        <h3>Standard Room</h3>
+        <p>Comfortable room with basic facilities.</p>
+        <button>Book Now</button>
+      </div>
+
+      <div class="room">
+        <img src="https://images.unsplash.com/photo-1560448075-bb4d9b99f7c6">
+        <h3>Deluxe Room</h3>
+        <p>Spacious room with beautiful view.</p>
+        <button>Book Now</button>
+      </div>
+
+      <div class="room">
+        <img src="https://images.unsplash.com/photo-1578683010236-d716f9a3f461">
+        <h3>Suite</h3>
+        <p>Luxury suite with premium services.</p>
+        <button>Book Now</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <h2>Our Services</h2>
+    <p>✔ Free WiFi</p>
+    <p>✔ Swimming Pool</p>
+    <p>✔ 24/7 Room Service</p>
+    <p>✔ Restaurant & Spa</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: wafhotel@email.com</p>
+    <p>Phone: +60 11-3535 2102</p>
+    <p>Location: Kuala Lumpur, Malaysia</p>
+  </section>
+
+  <footer>
+    <p>© 2026 Waf Hotel. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
